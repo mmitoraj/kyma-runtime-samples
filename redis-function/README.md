@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This sample is no longer maintained or updated.
+
 # Redis and Kyma Functions
 
 ## Overview

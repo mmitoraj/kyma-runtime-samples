@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This sample is no longer maintained or updated.
+
 # Sample to extend SAP Cloud for Customer with user propagation via XSUAA
 
 ## Overview

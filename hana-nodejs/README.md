@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This sample is no longer maintained or updated.
+
 # HANA Cloud NodeJS API
 
 [![Build docker hana-nodejs](https://github.com/SAP-samples/kyma-runtime-extension-samples/actions/workflows/build-docker-hana-nodejs.yml/badge.svg?branch=main)](https://github.com/SAP-samples/kyma-runtime-extension-samples/actions/workflows/build-docker-hana-nodejs.yml)

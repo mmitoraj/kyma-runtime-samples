@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This sample is no longer maintained or updated.
+
 # S/4HANA Nodejs SAP Cloud SDK Example
 
 ## Overview

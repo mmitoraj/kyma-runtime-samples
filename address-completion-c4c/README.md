@@ -1,6 +1,11 @@
+> [!CAUTION]
+> This sample is no longer maintained or updated.
+
+# Use SAP BTP, Kyma Runtime to Extend SAP Sales Cloud
+
 # Overview
 
-This sample provides details on how  SAP BTP Kyma runtime can be used to extend SAP Sales Cloud (SAP Cloud for Customer).
+This sample provides details on how SAP BTP, Kyma runtime can be used to extend SAP Sales Cloud (SAP Cloud for Customer).
 It verifies and corrects the address data entered for the Account by using an extension built on SAP BTP Kyma runtime.
 
 ## Samples

@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This sample is no longer maintained or updated.
+
 # Order Validation Demo
 
 ## Introduction

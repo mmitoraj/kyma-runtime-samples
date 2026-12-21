@@ -1,3 +1,5 @@
+> [!CAUTION]
+> This sample is no longer maintained or updated.
 
 # Marketing Mock
 

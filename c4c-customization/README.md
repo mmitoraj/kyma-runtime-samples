@@ -1,8 +1,11 @@
+> [!CAUTION]
+> This sample is no longer maintained or updated.
+
 # SAP Cloud for Customer Backend Extensibility
 
 As a custom IAS tenant is used, it is required to log in using a private browsing session not to interfere with the global SAP IAS tenant.
 
-## Scenario abstract
+## Scenario Abstract
 
 The demo requires an SAP Cloud for Customer system integrated with SAP BTP, Kyma runtime. The SAP Cloud for Customer system must be connected to SAP Cloud Identity instance.
 
@@ -10,7 +13,7 @@ Part of this project are two lambda functions. Both functions are bound to Redis
 
 The UI extension is an Angular application with OIDC client. An OIDC client is required to authenticate the user in the frontend. The extension UI is hooked into an activity task using SAP Cloud for Customer Mashups.
 
-## Project structure
+## Project Structure
 
 The project contains the following directories:
 

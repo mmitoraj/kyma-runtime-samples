@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This sample is no longer maintained or updated.
+
 # Product Review Sentiment Analysis with SAP Commerce Cloud and SAP BTP, Kyma runtime
 
 ## Introduction

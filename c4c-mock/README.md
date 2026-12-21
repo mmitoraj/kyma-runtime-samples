@@ -1,9 +1,11 @@
+> [!CAUTION]
+> This sample is no longer maintained or updated.
 
 # Cloud for Customer Mock
 
 This application emulates SAP Cloud for Customer. It uses the **varkes-api-server** to connect to a `SAP Business Technology Platform, Kyma Runtime` and register the bundled ODATA APIs which are also mocked using the  **varkes-odata-mock**. For the list of mocked APIs, see [`varkes_config.json`](varkes_config.json).
 
-## Run locally using Docker
+## Run Locally Using Docker
 
 To run the mock locally, run:
 
@@ -14,7 +16,7 @@ docker run -p 10000:10000 \
   ghcr.io/sap-samples/xf-application-mocks/c4c-mock:latest
 ```
 
-### Access the mock locally
+### Access the Mock Locally
 
 * For the mock UI, see `http://localhost:10000`
 * For the API used to to pair the mock, see `http://localhost:10000/console`
@@ -41,7 +43,7 @@ kubectl apply -f https://raw.githubusercontent.com/SAP/xf-application-mocks/main
 
 These commands expose the UI and API of the mock via an `API` resource and makes the UI accessible at: `https://c4c.{yourDomain}`
 
-## Run mock on Kubernetes
+## Run Mock on Kubernetes
 
 1. Set up the Namespace:
 

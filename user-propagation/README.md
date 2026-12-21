@@ -1,4 +1,7 @@
-# Sample to extend SAP Cloud for Customer with user propagation
+> [!CAUTION]
+> This sample is no longer maintained or updated.
+
+# Sample to Extend SAP Cloud for Customer with User Propagation
 
 ## Overview
 
