@@ -194,44 +194,6 @@ It makes another call to create a C4C task for the logged-in user.
     kubectl -n dev apply -f k8s/frontend/angular-app.yaml
     ```
 
-### Deploy Auth Proxy Application
-
-The [App Auth Proxy](../app-auth-proxy/README.md) provides serverside authentication/authorization using the OIDC configuration provided by xsuaa. Due to the trust setup between SCP and IAS, IAS can be used to authenticate and provide a user store.
-
-1. Within `./k8s/auth-proxy/configmap.yaml` adjust the **cluster-domain** value of the **redirect_uri** to match the domain of the Kyma runtime and then apply the ConfigMap:
-
-    ```shell
-    kubectl -n dev apply -f ./k8s/auth-proxy/configmap.yaml
-    ```
-
-2. Get the name of the xsuaa ServiceInstance:
-
-    ```shell
-    kubectl -n dev get serviceinstances
-    ```
-
-    For example:
-
-    ```shell
-    | NAME                   | CLASS                     | PLAN        | STATUS | AGE |
-    | ---------------------- | ------------------------- | ----------- | ------ | --- |
-    | **_xsuaa-showy-yard_** | ClusterServiceClass/xsuaa | application | Ready  | 63m |
-    ```
-
-3. Within `./k8s/auth-proxy/deployment.yaml` adjust the value of `<Service Instance Name>` to the XSUAA service instance name and the apply the Deployment:
-
-    ```shell
-    kubectl -n dev apply -f ./k8s/auth-proxy/deployment.yaml
-    ```
-
-4. Apply the APIRule:
-
-    ```shell
-    kubectl -n dev apply -f ./k8s/auth-proxy/apirule.yaml
-    ```
-
-5. Access the app at `https://c4c-user-prop-xsuaa.{kyma-cluster-domain}`
-
 ## Takeaways
 
 - It is possible to build in the Kyma runtime the extensions and flows that require user propagation. This feature has been requested by various customers.

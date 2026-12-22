@@ -12,11 +12,7 @@ The docker image used is available [here](./docker/Dockerfile).
 - [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/) configured to use the `KUBECONFIG` file downloaded from the Kyma runtime.
 - A HANA Cloud instance
 
-## Deployment method
-
-You could either deploy geoserver manually or using the provided [helm chart](../helm-charts/geoserver/README.md)
-
-## Deploy the app manually
+## Deploy the App Manually
 
 1. Create a new `geo` Namespace:
 
@@ -84,7 +80,7 @@ Since the jdbc drivers are pre-installed in the docker image, you can directly d
 - [a blog post](https://blogs.sap.com/2019/11/26/open-source-gis-with-sap-hana/)
 - [the documentation](https://docs.geoserver.org/latest/en/user/community/hana/index.html)
 
-## Run the Docker image locally
+## Run the Docker Image Locally
 
 To run the Docker image locally, run this command:
 

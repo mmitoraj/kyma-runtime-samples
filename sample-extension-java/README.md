@@ -30,7 +30,7 @@ The Spring Boot application implements a simple `Orders` API with CRUD operation
 
 ## Steps
 
-### Prepare for deployment
+### Prepare for Deployment
 
 * Create a new `dev` Namespace:
 
@@ -62,8 +62,6 @@ The Spring Boot application implements a simple `Orders` API with CRUD operation
 ### Kubernetes Deployment
 
 This section details out deploying the extension using standard Kubernetes resources.
-
-To deploy as Helm chart, please refer to [Helm Chart Deployment](#helm-chart-deployment)
 
 * Update the image name in the [Kubernetes Deployment](k8s/deployment.yaml). Refer to the standard Kubernetes [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) and [Service](https://kubernetes.io/docs/concepts/services-networking/service/) definitions.
 
@@ -116,16 +114,12 @@ The `sample-extension-java` subdomain is specified in the **spec.service.host** 
     kubectl -n dev apply -f ./k8s/api-rule.yaml
     ```
 
-### Helm Chart Deployment
-
-A [Helm Chart definition](../helm-charts/sample-extension-java/README.md) is also available for developers to try out.
-
 #### Must Haves
 
 * [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
 * [Helm3](https://helm.sh/docs/intro/install/)
 
-#### Helm install
+#### Helm Install
 
 To install the helm chart in `dev` namespace, run the following command. Change to use your image. You can also override other parameters defined in [values.yaml](../helm-charts/sample-extension-java/values.yaml)
 
@@ -139,7 +133,7 @@ To verify, the installed chart, run:
 helm -n dev ls
 ```
 
-### Try it out
+### Try It Out
 
 Access the APIs through this URL: <https://sample-extension-java.{cluster domain}/orders>
 

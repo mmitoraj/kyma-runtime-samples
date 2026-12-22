@@ -145,7 +145,3 @@ You can run the on-premise system on your laptop or in a test system. For simpli
 ## Testing
 
 Access the sales data for the logged-in user by adjusting the URL: <https://principal-prop-on-prem.{your-cluster-domain}/sap/com/onprem/mysales>.
-
-## Troubleshooting
-
-* [Issues with connectivity-proxy/on-prem calls](../troubleshooting/README.md#on-premise-connectivity)
